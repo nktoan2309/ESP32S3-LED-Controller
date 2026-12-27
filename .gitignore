@@ -1,0 +1,46 @@
+# ESP-IDF
+/build/
+/managed_components/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.elf
+*.map
+*.bin
+*.o
+*.obj
+*.a
+*.log
+sdkconfig.old
+sdkconfig.*.old
+# Theo dõi sdkconfig, sdkconfig.defaults và cả hai custom chip
+!*.chip.wasm
+!*.chip.json
+# Mô phỏng và dữ liệu riêng
+*.vcd
+/captures/
+/results/
+*.fst
+*.zip
+*.bak
+*.tmp
+*~
+*.dump
+*.dmp
+*.pem
+*.key
+.env
+.env.*
+.wokwi/
+secrets.*
+credentials.*
+# Công cụ
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.22)
+set(IDF_TARGET esp32s3)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+set(PROJECT_VER "V6B-DUAL-7SEG")
+project(v6b_dual)

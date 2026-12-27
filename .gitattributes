@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.wasm binary
+*.c -text
+*.h -text
+sdkconfig -text
+sdkconfig.defaults -text
+*.chip.json -text
+diagram.json -text
+CMakeLists.txt -text

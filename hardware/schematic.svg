@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 635"><defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#526c80"/></marker></defs><rect width="1160" height="635" fill="#ffffff"/><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="1160" height="79" rx="0" fill="#102c46" stroke="none"/>
+<text x="32" y="47" font-size="25" font-weight="700" text-anchor="start" fill="white">Sơ đồ nguyên lý  /  Các nhánh lặp và hai công tắc nguồn</text>
+<text x="1124" y="45" font-size="14" font-weight="700" text-anchor="end" fill="#9ce4d4">THIẾT KẾ</text>
+<polyline points="55,126 1100,126" fill="none" stroke="#bb4729" stroke-width="3" stroke-linejoin="round"/>
+<text x="55" y="112" font-size="16" font-weight="400" text-anchor="middle" fill="#bb4729">3V3</text>
+<polyline points="55,558 1100,558" fill="none" stroke="#102c46" stroke-width="3" stroke-linejoin="round"/>
+<text x="62" y="585" font-size="16" font-weight="400" text-anchor="middle" fill="#102c46">GND</text>
+<polyline points="215,126 215,180 178,216" fill="none" stroke="#102c46" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="177,190 177,258" fill="none" stroke="#102c46" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="177,231 215,265 215,316" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="30,224 65,224" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="65" y="211" width="62" height="26" rx="0" fill="white" stroke="#526c80"/>
+<text x="96" y="229" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">1 kΩ</text>
+<polyline points="127,224 177,224" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="149,224 149,190" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="136" y="147" width="26" height="43" rx="0" fill="white" stroke="#526c80"/>
+<polyline points="149,147 149,126" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<text x="104" y="176" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">10 kΩ</text>
+<text x="54" y="202" font-size="14" font-weight="400" text-anchor="middle" fill="#2262a0">GPIO4</text>
+<text x="228" y="176" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">E</text>
+<text x="167" y="248" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">B</text>
+<text x="229" y="278" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">C</text>
+<text x="303" y="229" font-size="16" font-weight="400" text-anchor="middle" fill="#00786c">T1 • BC557B</text>
+<rect x="112" y="316" width="206" height="80" rx="6" fill="#e5f5f3" stroke="#9ccdc5"/>
+<text x="215.0" y="348" font-size="18" font-weight="700" text-anchor="middle" fill="#00786c">D1 • 5161BS</text>
+<text x="215.0" y="373" font-size="15" font-weight="400" text-anchor="middle" fill="#102c46">COM 3, 8 riêng</text>
+<polyline points="215,396 215,435" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="635,126 635,180 598,216" fill="none" stroke="#102c46" stroke-width="2" stroke-linejoin="round" marker-end="url(#tip)"/>
+<polyline points="597,190 597,258" fill="none" stroke="#102c46" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="597,231 635,265 635,316" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="450,224 485,224" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="485" y="211" width="62" height="26" rx="0" fill="white" stroke="#526c80"/>
+<text x="516" y="229" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">1 kΩ</text>
+<polyline points="547,224 597,224" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="569,224 569,190" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="556" y="147" width="26" height="43" rx="0" fill="white" stroke="#526c80"/>
+<polyline points="569,147 569,126" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<text x="524" y="176" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">10 kΩ</text>
+<text x="474" y="202" font-size="14" font-weight="400" text-anchor="middle" fill="#2262a0">GPIO5</text>
+<text x="648" y="176" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">E</text>
+<text x="587" y="248" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">B</text>
+<text x="649" y="278" font-size="14" font-weight="400" text-anchor="middle" fill="#102c46">C</text>
+<text x="723" y="229" font-size="16" font-weight="400" text-anchor="middle" fill="#00786c">T2 • BC557B</text>
+<rect x="532" y="316" width="206" height="80" rx="6" fill="#e5f5f3" stroke="#9ccdc5"/>
+<text x="635.0" y="348" font-size="18" font-weight="700" text-anchor="middle" fill="#00786c">D2 • 5161BS</text>
+<text x="635.0" y="373" font-size="15" font-weight="400" text-anchor="middle" fill="#102c46">COM 3, 8 riêng</text>
+<polyline points="635,396 635,435" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="215,435 635,435" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<text x="425" y="424" font-size="15" font-weight="400" text-anchor="middle" fill="#102c46">a … g • 7 đường tách biệt</text>
+<polyline points="425,435 425,452" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="365" y="452" width="120" height="32" rx="0" fill="white" stroke="#526c80"/>
+<text x="425" y="474" font-size="16" font-weight="400" text-anchor="middle" fill="#102c46">7 × 470 Ω</text>
+<polyline points="425,484 425,504" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="336" y="504" width="178" height="32" rx="6" fill="#e3f4f0" stroke="none"/>
+<text x="425" y="526" font-size="16" font-weight="400" text-anchor="middle" fill="#102c46">U2 Q0…Q6</text>
+<rect x="841" y="170" width="236" height="80" rx="6" fill="#e5f5f3" stroke="#9ccdc5"/>
+<text x="959.0" y="202" font-size="18" font-weight="700" text-anchor="middle" fill="#00786c">U1 Q0…Q7</text>
+<text x="959.0" y="227" font-size="15" font-weight="400" text-anchor="middle" fill="#102c46">8 nhánh riêng</text>
+<polyline points="959,250 959,295" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<rect x="901" y="295" width="116" height="31" rx="0" fill="white" stroke="#526c80"/>
+<text x="959" y="316" font-size="16" font-weight="400" text-anchor="middle" fill="#102c46">8 × 470 Ω</text>
+<polyline points="959,326 959,386" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<path d="M938 386H980L959 418Z M937 418H981" stroke="#c34834" fill="#f9cfc8" stroke-width="2"/>
+<polyline points="959,418 959,558" fill="none" stroke="#526c80" stroke-width="2" stroke-linejoin="round"/>
+<text x="1031" y="404" font-size="16" font-weight="400" text-anchor="middle" fill="#102c46">LED × 8</text>
+<text x="574" y="607" font-size="16" font-weight="400" text-anchor="middle" fill="#526c80">U1.9 → U2.14   •   GPIO12 → SHCP   •   GPIO13 → STCP   •   OE độc lập, kéo lên 10 kΩ</text></g></svg>

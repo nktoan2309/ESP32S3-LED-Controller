@@ -1,0 +1,5 @@
+{
+  "name": "100nF",
+  "author": "HUST BTL",
+  "pins": ["VCC", "GND"]
+}

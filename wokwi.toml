@@ -1,0 +1,13 @@
+[wokwi]
+version = 1
+firmware = "build/flasher_args.json"
+elf = "build/v6b_dual.elf"
+vcdFile = "C_scan.vcd"
+
+[[chip]]
+name = "pnp"
+binary = "pnp.chip.wasm"
+
+[[chip]]
+name = "c100n"
+binary = "c100n.chip.wasm"
